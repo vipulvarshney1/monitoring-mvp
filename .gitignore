@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+coverage/
+
+# Go
+bin/
+*.exe
+*.out
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
